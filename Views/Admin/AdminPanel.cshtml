@@ -1,0 +1,94 @@
+﻿@{
+    ViewData["Title"] = "Admin Panel";
+}
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<div class="flex min-h-screen bg-[#f7f8ff]">
+
+    <!-- Sidebar -->
+    <aside class="w-60 min-h-screen bg-[#e8edff] border-r border-[#cfd8ff] flex flex-col">
+        <!-- Admin Icon -->
+        <div class="flex flex-col items-center py-6">
+            <img src="https://cdn-icons-png.flaticon.com/512/456/456212.png" class="w-16 mb-4" alt="Admin" />
+            <h2 class="font-bold text-lg">Admin</h2>
+        </div>
+
+        <!-- Menu Links -->
+        <nav class="flex flex-col space-y-4 px-6">
+            <a asp-controller="Admin" asp-action="ProjectAdministrator_CompanyDB" class="flex items-center text-[#606fc7] font-semibold hover:underline">
+                <i class="fa-solid fa-user mr-2"></i> 
+                <span>Detailes</span>
+            </a>
+            <a asp-controller="Home" asp-action="Index" class="flex items-center text-[#606fc7] hover:underline">
+                <i class="fa-solid fa-chart-line mr-2"></i>
+                <span>Home</span>
+            </a>
+            <a asp-controller="Admin" asp-action="UserRoleSelection" class="flex items-center text-[#606fc7] hover:underline">
+                <i class="fa-solid fa-user-plus mr-2"></i>
+                <span>Add account</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-8">
+        <!-- Header -->
+        <div class="flex justify-between items-center mb-6">
+            <button class="text-xl hover:scale-110 transition-transform duration-200">
+                <i class="fa-solid fa-bell"></i>
+            </button>
+            <a href="#" class="text-sm font-semibold hover:underline flex items-center hover:scale-105 transition-transform duration-200">
+                <i class="fa-solid fa-arrow-left mr-1"></i> BACK
+            </a>
+        </div>
+
+        <!-- Table -->
+        <div class="overflow-x-auto">
+            <table class="min-w-full border border-[#d1d5db] text-sm">
+                <thead class="bg-[#d6d9ff]">
+                    <tr>
+                        <th class="px-4 py-2 text-left border">Name</th>
+                        <th class="px-4 py-2 text-left border">Email</th>
+                        <th class="px-4 py-2 text-left border">Age</th>
+                        <th class="px-4 py-2 text-left border">Phone number</th>
+                        <th class="px-4 py-2 text-left border">Access level</th>
+                        <th class="px-4 py-2 text-left border">Action</th>
+                    </tr>
+                </thead>
+                <tbody class="bg-white">
+                    <tr>
+                        <td class="px-4 py-2 border">Ahmed</td>
+                        <td class="px-4 py-2 border">Ahmed@gmail.com</td>
+                        <td class="px-4 py-2 border">24</td>
+                        <td class="px-4 py-2 border">01150582521</td>
+                        <td class="px-4 py-2 border">
+                            <span class="bg-gray-200 px-2 py-1 rounded">Project administrator</span>
+                        </td>
+                        <td class="px-4 py-2 border flex space-x-2">
+                            <button class="bg-gray-200 px-3 py-1 rounded hover:bg-gray-300 transition-colors duration-200 hover:scale-105 transform">Update</button>
+                            <button class="bg-gray-200 px-3 py-1 rounded hover:bg-red-300 transition-colors duration-200 hover:scale-105 transform">Delete</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="px-4 py-2 border">Emad</td>
+                        <td class="px-4 py-2 border">Emad123@gmail.com</td>
+                        <td class="px-4 py-2 border">30</td>
+                        <td class="px-4 py-2 border">01099570855</td>
+                        <td class="px-4 py-2 border">
+                            <span class="bg-gray-200 px-2 py-1 rounded">Sales man</span>
+                        </td>
+                        <td class="px-4 py-2 border flex space-x-2">
+                            <button class="bg-gray-200 px-3 py-1 rounded hover:bg-gray-300 transition-colors duration-200 hover:scale-105 transform">Update</button>
+                            <button class="bg-gray-200 px-3 py-1 rounded hover:bg-red-300 transition-colors duration-200 hover:scale-105 transform">Delete</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</div>
+
+
+

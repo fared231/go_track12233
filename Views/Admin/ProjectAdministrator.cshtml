@@ -1,0 +1,36 @@
+﻿@{
+    ViewData["Title"] = "Project Administrator";
+}
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<div class="min-h-screen bg-[#f1f4fb] flex flex-col">
+    <!-- Header -->
+    <div class="flex items-center justify-between p-4">
+        <div class="flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-700" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm-1-4h2V8h-2v6zm0-8h2V4h-2v2z" clip-rule="evenodd" />
+            </svg>
+            <span class="text-sm">GO_Track</span>
+        </div>
+        <a href="#" class="text-black font-bold text-sm hover:underline flex items-center">
+            <span class="mr-1 text-lg">&larr;</span> BACK
+        </a>
+    </div>
+
+    <!-- Form Section -->
+    <div class="flex flex-1 justify-center items-center">
+        <div class="bg-transparent p-6 w-full max-w-sm">
+            <h2 class="text-center text-lg font-bold mb-6">PROJECT ADMINISTRATOR</h2>
+            <form method="post" class="flex flex-col gap-3">
+                <input type="text" name="Name" placeholder="Name" class="border border-gray-300 px-3 py-2 text-sm outline-none focus:border-blue-500" required />
+                <input type="email" name="Email" placeholder="Email" class="border border-gray-300 px-3 py-2 text-sm outline-none focus:border-blue-500" required />
+                <input type="number" name="Age" placeholder="Age" class="border border-gray-300 px-3 py-2 text-sm outline-none focus:border-blue-500" required />
+                <input type="tel" name="PhoneNumber" placeholder="Phone number" class="border border-gray-300 px-3 py-2 text-sm outline-none focus:border-blue-500" required />
+
+                <button type="submit" class="bg-[#4267e9] hover:bg-blue-700 text-white py-2 text-sm">Save</button>
+            </form>
+        </div>
+    </div>
+</div>
+

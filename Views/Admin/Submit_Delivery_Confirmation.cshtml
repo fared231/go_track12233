@@ -1,0 +1,82 @@
+﻿@{
+    ViewData["Title"] = "Submit Delivery Confirmation";
+}
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<div class="flex min-h-screen bg-[#f7f8ff]">
+    <!-- Sidebar -->
+    <aside class="w-60 min-h-screen bg-[#e8edff] border-r border-[#cfd8ff] flex flex-col">
+        <div class="flex flex-col items-center py-6">
+            <img src="https://cdn-icons-png.flaticon.com/512/456/456212.png" class="w-16 mb-4" alt="Admin" />
+            <h2 class="font-bold text-lg">Go_Track</h2>
+        </div>
+        <nav class="flex flex-col space-y-4 px-6">
+            <a href="#" class="flex items-center text-[#606fc7] font-semibold hover:underline">
+                <i class="fa-solid fa-house mr-2"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="#" class="flex items-center text-[#606fc7] hover:underline">
+                <i class="fa-solid fa-truck mr-2"></i>
+                <span>Deliveries</span>
+            </a>
+            <a href="#" class="flex items-center text-[#606fc7] hover:underline">
+                <i class="fa-solid fa-user mr-2"></i>
+                <span>Clients</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-8">
+        <!-- Header -->
+        <div class="flex justify-between items-center mb-6">
+            <h1 class="text-lg font-bold text-gray-700">Submit Delivery Confirmation</h1>
+            <a href="#" class="text-sm font-semibold hover:underline flex items-center hover:scale-105 transition-transform duration-200">
+                <i class="fa-solid fa-arrow-left mr-1"></i> BACK
+            </a>
+        </div>
+
+        <!-- Card Form -->
+        <div class="bg-white rounded-lg shadow p-6 max-w-3xl">
+            <h2 class="flex items-center text-lg font-semibold mb-4 text-gray-700">
+                <i class="fa-solid fa-paper-plane mr-2 text-blue-500"></i>
+                Submit Delivery Confirmation
+            </h2>
+
+            <!-- Notes -->
+            <div class="mb-4">
+                <label class="block font-medium mb-1">Notes <span class="text-red-500">*</span></label>
+                <textarea class="w-full border border-gray-300 rounded-md p-2 focus:outline-none focus:ring-2 focus:ring-blue-400" rows="4" placeholder="Write a short confirmation or any remarks..."></textarea>
+            </div>
+
+            <!-- Delivery Date + Client Representative -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                <div>
+                    <label class="block font-medium mb-1">Delivery Date</label>
+                    <input type="date" class="w-full border border-gray-300 rounded-md p-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">Client Representative</label>
+                    <input type="text" placeholder="Name of the client contact" class="w-full border border-gray-300 rounded-md p-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+                </div>
+            </div>
+
+            <!-- Checkbox -->
+            <div class="mb-6 flex items-center">
+                <input type="checkbox" id="confirm" class="mr-2">
+                <label for="confirm" class="text-sm">I confirm the client received the requested items.</label>
+            </div>
+
+            <!-- Done Button -->
+            <div class="flex justify-center">
+                <button class="border border-[#cfd8ff] px-6 py-2 rounded-md font-bold text-gray-700 hover:bg-[#e8edff] transition duration-200">
+                    Done
+                </button>
+            </div>
+        </div>
+    </main>
+</div>
+
+

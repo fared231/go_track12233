@@ -1,0 +1,46 @@
+﻿@{
+    ViewData["Title"] = "Project Administrator_CompanyDB";
+}
+
+<!-- ربط Tailwind CSS من الـ CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<div class="min-h-screen bg-[#f7f8ff] px-8 py-8">
+    <!-- الزر واللوجو -->
+    <div class="flex justify-between items-center mb-6">
+        <div class="flex items-center gap-2 text-xs text-gray-600">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-gray-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V7"/></svg>
+            GO_Track
+        </div>
+        <a href="#" class="text-xs font-bold text-black hover:underline flex items-center">
+            <span class="mr-1">&larr;</span> BACK
+        </a>
+    </div>
+
+    <!-- PROJECT ADMINISTRATOR  -->
+    <p class="font-bold mb-2">PROJECT ADMINISTRATOR</p>
+    <div class="border border-gray-300 rounded mb-8 bg-white">
+        <div class="grid grid-cols-7 text-sm font-medium text-gray-700 divide-x divide-gray-300">
+            <div class="py-2 px-3">Name</div>
+            <div class="py-2 px-3">EMAIL</div>
+            <div class="py-2 px-3">PHONE</div>
+            <div class="py-2 px-3">LOCATION</div>
+            <div class="py-2 px-3">TIME</div>
+            <div class="py-2 px-3">DATE</div>
+            <div class="py-2 px-3">NOTE</div>
+        </div>
+        <!-- بيانات تضاف هنا -->
+    </div>
+
+    <!-- COMPANY  -->
+    <p class="font-bold mb-2">COMPANY</p>
+    <div class="border border-gray-300 rounded bg-white">
+        <div class="grid grid-cols-4 text-sm font-medium text-gray-700 divide-x divide-gray-300">
+            <div class="py-2 px-3">NAME OF COMPANY</div>
+            <div class="py-2 px-3">COMPANY SPECIALIZATION</div>
+            <div class="py-2 px-3">LOCATION</div>
+            <div class="py-2 px-3">NOTE</div>
+        </div>
+        <!-- بيانات تضاف هنا -->
+    </div>
+</div>

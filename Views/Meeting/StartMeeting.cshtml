@@ -1,0 +1,73 @@
+@{
+    ViewData["Title"] = "Start Meeting";
+}
+
+<!-- Full page container -->
+<div class="min-vh-100 w-100 d-flex flex-column justify-content-between" style="background-color: #F1F4FE;">
+
+    <!-- Top Bar -->
+    <div class="d-flex justify-content-between align-items-center px-3 pt-3">
+        <!-- Left: Menu -->
+        <img src="~/images/icons/menu.svg" alt="Menu" width="24" height="24" />
+
+        <!-- Center: Title -->
+        <h5 class="mt-4 mb-0 fw-bold">START_MEETING</h5>
+
+        <!-- Right: Profile -->
+        <div class="d-flex align-items-center gap-1">
+            <img src="~/images/icons/puzzle.svg" alt="Profile" width="20" height="20" />
+            <span class="small text-secondary">GO_Track</span>
+        </div>
+    </div>
+
+    <!-- Center Microphone -->
+    <div class="text-center" style="margin-top: 20px;">
+        <img src="~/images/icons/mic.svg" alt="Microphone" class="mic-icon" />
+    </div>
+
+    <!-- Bottom Control Bar -->
+    <div class="d-flex justify-content-center pb-3 mb-4">
+        <div class="control-bar d-flex align-items-center justify-content-center gap-5 px-4 py-2">
+            <!-- Phone hang-up -->
+            <button class="btn btn-link p-0">
+                <img src="~/images/icons/cancel.svg" alt="Hang Up" width="32" height="32" />
+            </button>
+
+            <!-- Microphone -->
+            <button class="btn btn-link p-0">
+                <img src="~/images/icons/record.svg" alt="Mic" width="54" height="54" />
+            </button>
+
+            <!-- Stop -->
+            <button class="btn btn-link p-0">
+                <img src="~/images/icons/stop.svg" alt="Stop" width="32" height="32" />
+            </button>
+        </div>
+    </div>
+
+</div>
+
+<!-- Custom Styles -->
+<style>
+    html, body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        background-color: #F1F4FE; /* fallback */
+    }
+
+    .mic-icon {
+        width: 180px;
+        height: auto;
+    }
+
+    .control-bar {
+        border: 1px solid #6c63ff;
+        border-radius: 40px;
+        background-color: transparent;
+    }
+
+    .control-bar img {
+        cursor: pointer;
+    }
+</style>
